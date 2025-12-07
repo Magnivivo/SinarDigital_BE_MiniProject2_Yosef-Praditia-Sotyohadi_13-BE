@@ -1,0 +1,1 @@
+# SinarDigital_BE_MiniProject2_Yosef-Praditia-Sotyohadi_13-BE
